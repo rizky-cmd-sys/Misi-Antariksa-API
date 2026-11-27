@@ -1,0 +1,18 @@
+{
+  "name": "misi-antariksa-api",
+  "version": "1.0.0",
+  "description": "REST API manajemen misi antariksa dengan Express dan MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Rizky Bagus Gigih Asmara",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}
